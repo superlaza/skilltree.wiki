@@ -1,0 +1,6 @@
+Useful sublime packages:
+SublimeBookmarks
+    Use these custom key shorcuts
+        {"keys": ["ctrl+alt+b"], "command": "sublime_bookmark", "args" : { "type" : "goto" }},
+	{"keys": ["ctrl+alt+c"], "command": "sublime_bookmark", "args" : { "type" : "add" }},
+        {"keys": ["ctrl+alt+x"], "command": "sublime_bookmark", "args" : { "type" : "remove" }}
